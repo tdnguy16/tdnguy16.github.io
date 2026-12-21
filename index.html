@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tien Nguyen</title>
+<meta name="claude:search" content="Personal academic website of a Ph.D. candidate in industrial and systems engineering on the faculty job market. A single reading column with a short bio, job market paper, working papers, presentations, teaching and contact links, set in a serif journal style on white with ultramarine links. Similar to a GitHub Pages academic homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e8f2);--soft:light-dark(#5b5f6b,#a3a6b8);--acc:light-dark(#1d2bd8,#8f99ff);--rule:light-dark(#e4e5ea,#242638);--tint:light-dark(#f3f4fb,#151729)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Spectral,Georgia,serif;overflow-x:clip}
+a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(16px,5vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;gap:6px 20px;align-items:center;min-height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font:600 16px Inter,sans-serif;margin-right:auto}
+nav a{font:500 15px Inter,sans-serif;color:var(--soft);text-decoration:none;padding:12px 0}
+nav a:hover{color:var(--acc)}
+</style>
+<nav aria-label="Sections"><div class="wrap"><b>Tien Nguyen</b><a href="#about">About</a><a href="#jmp">Job market paper</a><a href="#papers">Papers</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{padding-block:clamp(36px,6vw,72px) 8px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:32px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,52px);line-height:1.05}
+.role{font:500 16px/1.5 Inter,sans-serif;color:var(--soft);margin:12px 0 0}
+.market{display:inline-block;margin-top:18px;font:600 14px Inter,sans-serif;color:var(--bg);background:var(--acc);padding:6px 12px;border-radius:999px}
+.photo{width:180px;aspect-ratio:1;border-radius:50%;background:var(--tint);border:1px solid var(--rule);display:grid;place-items:center;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo span{font:500 52px Spectral,serif;color:var(--acc)}
+@media(max-width:560px){.hero .wrap{grid-template-columns:1fr}.photo{width:120px;order:-1}.photo span{font-size:38px}}
+</style>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Tien Nguyen</h1>
+    <p class="role">Ph.D. Candidate, Industrial &amp; Manufacturing Systems Engineering<br>University of Michigan–Dearborn</p>
+    <span class="market">On the 2026–27 academic job market</span>
+  </div>
+  <div class="photo" aria-label="Portrait"><span>TN</span><!-- Replace with: <img src="photo.jpg" alt="Tien Nguyen"> --></div>
+</div></header>
+
+<style>
+section{padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--rule)}
+section:first-of-type{border-top:0}
+h2{font-size:clamp(28px,4vw,34px);margin-bottom:18px}
+p{margin:0 0 14px}
+.links{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:16px}
+.links a{font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--rule);padding:8px 14px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{border-color:var(--acc)}
+</style>
+<main>
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p>I study how to make good decisions about <b>shared, reusable capacity under uncertainty</b>, and how to turn optimal decisions into rules that people can read, audit, and trust. My work combines stochastic optimization, Markov decision processes, and interpretable machine learning, with applications to urban mobility, freight networks, and infrastructure.</p>
+  <p>I am advised by Dr. Armagan Bayram and expect to defend my dissertation in April 2027. Before my Ph.D., I worked for several years as a business and data analyst in Vietnam, where I saw good decisions fail because the people carrying them out could not see why they were right. I also hold an M.S. in Business Analytics (UM-Dearborn) and an M.S. in Management and a B.S. in Engineering (Arizona State University).</p>
+  <div class="links"><a href="cv.pdf">Academic CV</a><a href="research-statement.pdf">Research statement</a><a href="teaching-statement.pdf">Teaching statement</a><a href="https://github.com/tdnguy16">GitHub</a></div>
+</div></section>
+
+<style>
+.jmp{background:var(--tint);border-radius:14px;padding:clamp(20px,4vw,32px)}
+.jmp h3{font-size:clamp(22px,3vw,26px);margin-bottom:8px}
+.cite{font:15px/1.5 Inter,sans-serif;color:var(--soft);margin-bottom:16px}
+.fig{margin:20px 0 6px}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{font:14px/1.45 Inter,sans-serif;color:var(--soft);margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 4px}
+.stats div{border-top:2px solid var(--acc);padding-top:8px}
+.stats b{display:block;font:600 clamp(24px,4vw,32px)/1.1 Spectral,serif}
+.stats span{font:14px/1.4 Inter,sans-serif;color:var(--soft)}
+@media(max-width:480px){.stats{grid-template-columns:1fr}}
+</style>
+<section id="jmp"><div class="wrap">
+  <h2>Job market paper</h2>
+  <article class="jmp">
+    <h3>Stochastic Dynamic Pricing for Urban Curb Space Management: A Markov Decision Process Framework</h3>
+    <p class="cite">with Armagan Bayram · Submitted to <i>European Journal of Operational Research</i></p>
+    <p>Deliveries, ride-hailing, and parking compete for the same few curb spaces, yet cities still price the curb with static parking rates. I model dynamic curb pricing as a finite-horizon Markov decision process with reusable capacity, in which a driver’s willingness to accept a price depends on both the price and how full the curb already is. This occupancy effect breaks the regularity that classical revenue management relies on: the value function is neither monotone nor concave in remaining capacity. Yet the optimal policy remains threshold-structured, and I show why. Prices separate across uses within each period, each price balances conversion against an expected displacement cost that can be negative when occupancy itself is valuable, and a single-crossing argument delivers monotone prices without concavity. I then distill the optimal policy into a short, auditable decision tree.</p>
+    <figure class="fig">
+      <svg viewBox="0 0 640 170" role="img" aria-label="Threshold pricing: as remaining curb spaces rise, the optimal price steps down">
+        <g font-family="Inter,sans-serif" font-size="13" fill="currentColor">
+          <line x1="60" y1="140" x2="620" y2="140" stroke="var(--rule)" stroke-width="2"/>
+          <line x1="60" y1="20" x2="60" y2="140" stroke="var(--rule)" stroke-width="2"/>
+          <path d="M60 32 H190 V62 H330 V96 H470 V122 H620" fill="none" stroke="var(--acc)" stroke-width="4" stroke-linejoin="round"/>
+          <g fill="var(--acc)" opacity=".16"><rect x="60" y="32" width="130" height="108"/><rect x="190" y="62" width="140" height="78"/><rect x="330" y="96" width="140" height="44"/><rect x="470" y="122" width="150" height="18"/></g>
+          <text x="66" y="26">high price: curb nearly full</text>
+          <text x="476" y="114">low price: curb empty</text>
+          <text x="60" y="162">0</text><text x="560" y="162">remaining spaces →</text>
+          <text x="6" y="84" transform="rotate(-90 14 84)">price</text>
+        </g>
+      </svg>
+      <figcaption>The optimal price steps down as remaining capacity rises. This threshold structure holds in all of more than 1.7 million checks, even where the value function is irregular.</figcaption>
+    </figure>
+    <div class="stats">
+      <div><b>within 1%</b><span>of optimal revenue on curb sizes the rule never saw</span></div>
+      <div><b>+18%</b><span>revenue vs. fixed pricing across 400 random environments</span></div>
+      <div><b>~30% lower</b><span>average price than fixed pricing</span></div>
+    </div>
+    <div class="links"><a href="papers/curb-pricing.pdf">Paper</a><a href="papers/curb-pricing-slides.pdf">Slides</a></div>
+  </article>
+</div></section>
+
+<style>
+.pub{padding:16px 0;border-bottom:1px solid var(--rule)}
+.pub:last-child{border-bottom:0}
+.pub h3{font-size:20px;font-weight:600;margin-bottom:4px}
+.pub p{margin:0;font:15px/1.5 Inter,sans-serif;color:var(--soft)}
+.pub .note{color:var(--ink);font:16px/1.55 Spectral,serif;margin-top:6px}
+h4{font:600 15px Inter,sans-serif;color:var(--soft);margin:24px 0 2px}
+</style>
+<section id="papers"><div class="wrap">
+  <h2>Papers</h2>
+  <h4>Under review</h4>
+  <div class="pub">
+    <h3>Network-Level Proactive Intervention Optimization for Inland Waterway Lock Systems with Integrated Asset Health Prognostics</h3>
+    <p>with Armagan Bayram · Submitted to <i>International Journal of Production Research</i></p>
+    <p class="note">Shows that lock-closure costs on freight networks are strongly non-additive, so ranking assets one at a time misleads planning, and schedules maintenance with a two-stage stochastic program under uncertain, age-dependent failures. Supported in part by NSF Award No. 2138186.</p>
+  </div>
+  <h4>Refereed proceedings</h4>
+  <div class="pub">
+    <h3>Optimizing Curb Space Management through Dynamic Pricing</h3>
+    <p>with Armagan Bayram · <i>Proceedings of the IISE Annual Conference &amp; Expo</i>, 2025</p>
+  </div>
+</div></section>
+
+<style>
+.talks{list-style:none;padding:0;margin:0}
+.talks li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.talks li:last-child{border-bottom:0}
+.talks time{font:600 14px Inter,sans-serif;color:var(--acc);padding-top:3px}
+.talks span{display:block;font:15px/1.45 Inter,sans-serif;color:var(--soft)}
+</style>
+<section id="talks"><div class="wrap">
+  <h2>Presentations</h2>
+  <ul class="talks">
+    <li><time>Apr 2027</time><div>Behavioral Heterogeneity in AI-Enabled Resource Allocation: Implications for Manufacturing Operations<span>with Yi-Su Chen · POMS Annual Conference, Orlando, FL (accepted)</span></div></li>
+    <li><time>Apr 2027</time><div>Incentives and Public-Good Provision: A Behavioral Operations Study of Clinic Decisions<span>Yi-Su Chen and Tien Nguyen · POMS Annual Conference, Orlando, FL (accepted)</span></div></li>
+    <li><time>Nov 2026</time><div>Dynamic Pricing for Multi-Use Curb Space Management<span>Poster · INFORMS Annual Meeting, San Francisco, CA</span></div></li>
+    <li><time>Oct 2025</time><div>Optimizing Curb Space Management through Dynamic Pricing<span>INFORMS Annual Meeting, Atlanta, GA</span></div></li>
+    <li><time>May 2025</time><div>Optimizing Curb Space Management through Dynamic Pricing<span>IISE Annual Conference &amp; Expo, Atlanta, GA</span></div></li>
+    <li><time>May 2024</time><div>Optimizing Curb Space Management through Dynamic Pricing<span>IISE Annual Conference &amp; Expo, Montreal, QC</span></div></li>
+    <li><time>2022</time><div>What Makes a Good Game?<span>Poster · U-M Annual Data Science &amp; AI Summit, Ann Arbor, MI</span></div></li>
+  </ul>
+</div></section>
+
+<style>
+.course{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.course:last-of-type{border-bottom:0}
+.course h3{font-size:20px}
+.course p{grid-column:1/-1;margin:0;font:15px/1.5 Inter,sans-serif;color:var(--soft)}
+.course em{font:600 14px Inter,sans-serif;font-style:normal;color:var(--soft)}
+.rating{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;gap:10px;align-items:center;font:14px Inter,sans-serif;margin-top:6px}
+.rating i{display:block;height:10px;border-radius:5px;background:var(--rule)}
+.rating i b{display:block;height:100%;border-radius:5px;background:var(--acc)}
+.rating i.d b{background:var(--soft);opacity:.5}
+</style>
+<section id="teaching"><div class="wrap">
+  <h2>Teaching</h2>
+  <p>Instructor of record, University of Michigan–Dearborn. I teach problem first, method second: students meet a real decision before the technique that solves it.</p>
+  <div class="course">
+    <h3>Facilities Design (IMSE 4745)</h3><em>W25, W26</em>
+    <p>Layout, material flow, line balancing, and capacity, with a real-time factory-simulation project.</p>
+    <div style="grid-column:1/-1">
+      <div class="rating"><span>W25 instructor</span><i><b style="width:100%"></b></i><span>5.00</span></div>
+      <div class="rating"><span>W26 instructor</span><i><b style="width:93.6%"></b></i><span>4.68</span></div>
+      <div class="rating"><span>Dept. avg W25</span><i class="d"><b style="width:87.8%"></b></i><span>4.39</span></div>
+      <div class="rating"><span>Dept. avg W26</span><i class="d"><b style="width:88.4%"></b></i><span>4.42</span></div>
+    </div>
+  </div>
+  <div class="course">
+    <h3>Introduction to Operations Research (IMSE 3005)</h3><em>F25, F26</em>
+    <p>Linear and integer programming, network optimization, and simulation.</p>
+  </div>
+</div></section>
+
+<style>
+#contact p{font:16px/1.7 Inter,sans-serif}
+footer{border-top:1px solid var(--rule);padding:24px 0 40px;font:14px Inter,sans-serif;color:var(--soft)}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:tiendn@umich.edu">tiendn@umich.edu</a><br>
+  Department of Industrial &amp; Manufacturing Systems Engineering<br>University of Michigan–Dearborn, Dearborn, MI 48128<br>
+  GitHub: <a href="https://github.com/tdnguy16">github.com/tdnguy16</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">Last updated December 2026</div></footer>
+</body>
+</html>
