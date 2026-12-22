@@ -30,7 +30,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 nav .wrap{display:flex;gap:6px 20px;align-items:center;min-height:56px;overflow-x:auto;white-space:nowrap}
 nav b{font:600 16px Inter,sans-serif;margin-right:auto}
 nav a{font:500 15px Inter,sans-serif;color:var(--soft);text-decoration:none;padding:12px 0}
-nav a:hover{color:var(--acc)}
+nav b,nav a{flex:none} @media(max-width:600px){nav b{display:none}nav .wrap{gap:18px}}
 </style>
 <nav aria-label="Sections"><div class="wrap"><b>Tien Nguyen</b><a href="#about">About</a><a href="#jmp">Job market paper</a><a href="#papers">Papers</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></div></nav>
 
