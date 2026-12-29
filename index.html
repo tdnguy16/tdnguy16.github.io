@@ -163,10 +163,16 @@ h4{font:600 15px Inter,sans-serif;color:var(--soft);margin:24px 0 2px}
 .course h3{font-size:20px}
 .course p{grid-column:1/-1;margin:0;font:15px/1.5 Inter,sans-serif;color:var(--soft)}
 .course em{font:600 14px Inter,sans-serif;font-style:normal;color:var(--soft)}
-.rating{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;gap:10px;align-items:center;font:14px Inter,sans-serif;margin-top:6px}
-.rating i{display:block;height:10px;border-radius:5px;background:var(--rule)}
-.rating i b{display:block;height:100%;border-radius:5px;background:var(--acc)}
-.rating i.d b{background:var(--soft);opacity:.5}
+.rating{display:grid;grid-template-columns:44px minmax(0,1fr) 84px;gap:10px;align-items:center;font:14px Inter,sans-serif;margin-top:8px}
+.rating i{position:relative;display:block;height:10px;border-radius:5px;background:var(--rule)}
+.rating i b{display:block;height:100%;border-radius:5px;background:var(--acc);opacity:.85}
+.rating i u{position:absolute;top:-4px;width:2px;height:18px;margin-left:-1px;border-radius:1px;background:var(--ink)}
+.rating span:last-child{text-align:right;color:var(--soft)}
+.rating span:last-child strong{color:var(--ink);font-weight:600}
+.key{display:flex;gap:16px;font:13px Inter,sans-serif;color:var(--soft);margin-top:10px}
+.key i{display:inline-block;width:14px;height:8px;border-radius:4px;background:var(--acc);opacity:.85;margin-right:6px}
+.key i.t{width:2px;height:14px;border-radius:1px;background:var(--ink);opacity:1;vertical-align:-2px}
+.key+p{margin-top:12px}
 </style>
 <section id="teaching"><div class="wrap">
   <h2>Teaching</h2>
@@ -175,15 +181,14 @@ h4{font:600 15px Inter,sans-serif;color:var(--soft);margin:24px 0 2px}
     <h3>Facilities Design (IMSE 4745)</h3><em>W25, W26</em>
     <p>Layout, material flow, line balancing, and capacity, with a real-time factory-simulation project.</p>
     <div style="grid-column:1/-1">
-      <div class="rating"><span>W25 instructor</span><i><b style="width:100%"></b></i><span>5.00</span></div>
-      <div class="rating"><span>W26 instructor</span><i><b style="width:93.6%"></b></i><span>4.68</span></div>
-      <div class="rating"><span>Dept. avg W25</span><i class="d"><b style="width:87.8%"></b></i><span>4.39</span></div>
-      <div class="rating"><span>Dept. avg W26</span><i class="d"><b style="width:88.4%"></b></i><span>4.42</span></div>
+      <div class="rating"><span>W25</span><i><b style="width:100.0%"></b><u style="left:87.8%"></u></i><span><strong>5.00</strong> / 4.39</span></div>
+      <div class="rating"><span>W26</span><i><b style="width:93.6%"></b><u style="left:88.4%"></u></i><span><strong>4.68</strong> / 4.42</span></div>
+      <div class="key"><span><i></i>My instructor rating</span><span><i class="t"></i>Dept. average</span></div>
     </div>
   </div>
   <div class="course">
     <h3>Introduction to Operations Research (IMSE 3005)</h3><em>F25, F26</em>
-    <p>Linear and integer programming, network optimization, and simulation.</p><div style="grid-column:1/-1"><div class="rating"><span>F25 instructor</span><i><b style="width:68.8%"></b></i><span>3.44</span></div><div class="rating"><span>Dept. avg F25</span><i class="d"><b style="width:87.6%"></b></i><span>4.38</span></div><div class="rating"><span>F26 instructor</span><i><b style="width:86.8%"></b></i><span>4.34</span></div><div class="rating"><span>Dept. avg F26</span><i class="d"><b style="width:85.4%"></b></i><span>4.27</span></div></div><p>Students in my first offering asked for more worked examples, practice problems with full solutions, and clearer notes. I rebuilt the course around that feedback, and in Fall 2026 the overall course rating rose from 3.23 to 4.47, above the department mean of 4.23.</p>
+    <p>Linear and integer programming, network optimization, and simulation.</p><div style="grid-column:1/-1"><div class="rating"><span>F25</span><i><b style="width:68.8%"></b><u style="left:87.6%"></u></i><span><strong>3.44</strong> / 4.38</span></div><div class="rating"><span>F26</span><i><b style="width:86.8%"></b><u style="left:85.4%"></u></i><span><strong>4.34</strong> / 4.27</span></div><div class="key"><span><i></i>My instructor rating</span><span><i class="t"></i>Dept. average</span></div></div><p>Students in my first offering asked for more worked examples, practice problems with full solutions, and clearer notes. I rebuilt the course around that feedback, and in Fall 2026 the overall course rating rose from 3.23 to 4.47, above the department mean of 4.23.</p>
   </div>
 </div></section>
 
